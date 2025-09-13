@@ -1,0 +1,14 @@
+program_id: AIPM_Hackathon
+project_id: SmartTodo-Mama
+participant_name: Admin
+flow_dir: hackathon_new
+flow_base: "Flow/202501/2025-01-13/hackathon_new"
+stock_base: "Stock/programs/AIPM_Hackathon/projects/SmartTodo-Mama"
+period: 2025-01-13 → 2025-01-13
+purpose: 共働きママの忙しい日常を効率化するTODOアプリ
+background: 共働きママは家事、育児、仕事のタスクが複雑に絡み合い、優先順位の管理が困難
+app_type: TODOアプリ
+main_user: 共働きの忙しいママ
+app_summary: 5分で次の一手が決まる、ママ専用TODO管理アプリ
+share_repo: "libyn-inc/aipm-hackathon-share"
+share_local_dir: "Share/aipm-hackathon-share"
