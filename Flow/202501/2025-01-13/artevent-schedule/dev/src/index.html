@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artevent Schedule - アートイベント管理アプリ</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- メイン画面 (SC1) -->
+        <main id="main-screen" class="screen active" role="main">
+            <header class="app-header">
+                <h1 class="app-title">Artevent Schedule</h1>
+            </header>
+            
+            <section class="event-list-section" aria-labelledby="event-list-title">
+                <h2 id="event-list-title" class="section-title">今週の展覧会</h2>
+                <div id="filters-container" class="filters-container">
+                    <!-- フィルタリングUIが動的に挿入される -->
+                </div>
+                <div id="event-list" class="event-list" role="list">
+                    <!-- イベントカードが動的に挿入される -->
+                </div>
+            </section>
+            
+            <section class="schedule-proposal-section" aria-labelledby="schedule-title">
+                <h2 id="schedule-title" class="section-title">AI提案スケジュール</h2>
+                <div id="schedule-proposal" class="schedule-proposal" role="region">
+                    <!-- スケジュール提案が動的に挿入される -->
+                </div>
+            </section>
+            
+            <div class="action-buttons">
+                <button id="search-btn" class="btn btn-secondary" aria-label="イベント検索を実行">
+                    検索実行
+                </button>
+                <button id="settings-btn" class="btn btn-primary" aria-label="設定画面を開く">
+                    設定
+                </button>
+            </div>
+        </main>
+        
+        <!-- 詳細/設定画面 (SC2) -->
+        <div id="detail-screen" class="screen" role="dialog" aria-labelledby="detail-title" aria-hidden="true">
+            <header class="detail-header">
+                <button id="back-btn" class="btn btn-secondary" aria-label="メイン画面に戻る">
+                    ← 戻る
+                </button>
+                <h2 id="detail-title" class="detail-title">詳細・設定</h2>
+            </header>
+            
+            <section class="event-detail-section" aria-labelledby="event-detail-title">
+                <h3 id="event-detail-title" class="section-title">展覧会詳細</h3>
+                <div id="event-detail" class="event-detail" role="region">
+                    <!-- 展覧会詳細が動的に挿入される -->
+                </div>
+            </section>
+            
+            <section class="reminder-settings-section" aria-labelledby="reminder-title">
+                <h3 id="reminder-title" class="section-title">リマインド設定</h3>
+                <div id="reminder-settings" class="reminder-settings" role="region">
+                    <!-- リマインド設定が動的に挿入される -->
+                </div>
+            </section>
+            
+            <div class="action-buttons">
+                <button id="save-btn" class="btn btn-primary" aria-label="設定を保存">
+                    保存
+                </button>
+            </div>
+        </div>
+    </div>
+    
+        <script src="data.js"></script>
+        <script src="events.js"></script>
+        <script src="schedule.js"></script>
+        <script src="reminder.js"></script>
+        <script src="utils/route-optimizer.js"></script>
+        <script src="utils/calendar-integration.js"></script>
+        <script src="ui/event-cards.js"></script>
+        <script src="ui/filters.js"></script>
+        <script src="ui/schedule-proposal.js"></script>
+        <script src="ui/reminder-settings.js"></script>
+        <script src="app.js"></script>
+        
+        <!-- 初期化スクリプト -->
+        <script>
+            // ページ読み込み完了後に強制的にレンダリング
+            window.addEventListener('load', function() {
+                console.log('[html] Page loaded, forcing render');
+                if (window.app) {
+                    window.app.render();
+                }
+            });
+            
+            // さらに安全のため、少し遅延してレンダリング
+            setTimeout(function() {
+                console.log('[html] Delayed render from HTML');
+                if (window.app) {
+                    window.app.render();
+                }
+            }, 200);
+        </script>
+</body>
+</html>

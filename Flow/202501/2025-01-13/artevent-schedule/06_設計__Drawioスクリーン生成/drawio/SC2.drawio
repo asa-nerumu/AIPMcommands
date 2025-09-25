@@ -1,0 +1,37 @@
+<mxfile host="65bd71144e">
+    <diagram name="SC2_詳細設定画面" id="sc2-detail-screen">
+        <mxGraphModel dx="274" dy="466" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1240" pageHeight="1754" background="#ffffff" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="screen" value="SC2 詳細/設定画面" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#E2E8F0;strokeWidth=2;" parent="1" vertex="1">
+                    <mxGeometry x="40" y="40" width="600" height="800" as="geometry"/>
+                </mxCell>
+                <mxCell id="header" value="詳細・設定" style="text;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;fontSize=20;fontStyle=1;fontColor=#1E293B;" parent="screen" vertex="1">
+                    <mxGeometry x="24" y="16" width="552" height="28" as="geometry"/>
+                </mxCell>
+                <mxCell id="backBtn" value="← 戻る" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F1F5F9;fontColor=#475569;strokeColor=#CBD5E1;fontSize=14;" parent="screen" vertex="1">
+                    <mxGeometry x="24" y="56" width="80" height="32" as="geometry"/>
+                </mxCell>
+                <mxCell id="eventDetailTitle" value="展覧会詳細" style="text;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;fontSize=18;fontColor=#374151;" parent="screen" vertex="1">
+                    <mxGeometry x="24" y="104" width="552" height="24" as="geometry"/>
+                </mxCell>
+                <mxCell id="eventDetailCard" value="🎨 ルーブル美術館展&#10;開催期間: 2025/1/15-1/20&#10;会場: 東京都美術館&#10;開館時間: 9:30-17:30&#10;料金: 一般 1,800円&#10;[カレンダーに追加] [共有]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=1;align=left;verticalAlign=top;spacingLeft=12;spacingTop=8;fontColor=#000000;" parent="screen" vertex="1">
+                    <mxGeometry x="24" y="136" width="552" height="150" as="geometry"/>
+                </mxCell>
+                <mxCell id="reminderTitle" value="リマインド設定" style="text;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;fontSize=18;fontColor=#374151;" parent="screen" vertex="1">
+                    <mxGeometry x="24" y="304" width="552" height="24" as="geometry"/>
+                </mxCell>
+                <mxCell id="reminderCard" value="☑️ 開催1日前に通知&#10;☑️ 当日の2時間前に通知&#10;☑️ 開催終了3日前にアラート&#10;通知時間: [09:00] ▼" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=1;align=left;verticalAlign=top;spacingLeft=12;spacingTop=8;fontColor=#000000;" parent="screen" vertex="1">
+                    <mxGeometry x="24" y="336" width="552" height="100" as="geometry"/>
+                </mxCell>
+                <mxCell id="saveBtn" value="保存" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#3B82F6;fontColor=#FFFFFF;strokeColor=#3B82F6;fontSize=16;fontStyle=1;" parent="screen" vertex="1">
+                    <mxGeometry x="24" y="456" width="120" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="bottomSpace" value="" style="text;whiteSpace=wrap;html=1;" parent="screen" vertex="1">
+                    <mxGeometry x="24" y="520" width="552" height="40" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

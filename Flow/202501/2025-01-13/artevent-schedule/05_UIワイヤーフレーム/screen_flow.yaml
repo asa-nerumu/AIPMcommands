@@ -1,0 +1,16 @@
+flows:
+  MVP:
+    - from: SC1
+      action: スケジュール選択
+      to: SC2
+    - from: SC2
+      action: 戻る
+      to: SC1
+  Release1:
+    - from: SC1
+      action: 設定
+      to: SC2
+    - from: SC2
+      action: 完了
+      to: SC1
+

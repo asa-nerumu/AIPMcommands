@@ -1,0 +1,20 @@
+program_id: AIPM_Hackathon
+project_id: Artevent-Schedule
+participant_name: asa
+flow_dir: artevent-schedule
+flow_base: "Flow/202501/2025-01-13/artevent-schedule"
+stock_base: "Stock/programs/AIPM_Hackathon/projects/Artevent-Schedule"
+period: 2025-01-13 → 2025-01-13
+purpose: 自分で調べて考えなくても、アートイベントに効率的に見に行くことができるようになる
+background: 手動で情報を自動で情報収集してスケジューリングすると抜け漏れやスケジューリングがうまくできずに見逃してしまうため
+app_type: イベント情報の管理アプリ
+main_user: 忙しい社会人でアートが好きな人
+app_summary: 週末見に行く展覧会をおまかせでプランニングしてもらえる！
+share_repo: "libyn-inc/aipm-hackathon-share"
+share_local_dir: "Share/aipm-hackathon-share"
+
+
+
+
+
+

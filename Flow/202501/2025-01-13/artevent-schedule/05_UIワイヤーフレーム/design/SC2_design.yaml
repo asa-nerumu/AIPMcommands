@@ -1,0 +1,59 @@
+screen: SC2
+title: 詳細/設定画面
+tokens:
+  color_primary: "#3b82f6"
+  color_secondary: "#8b5cf6"
+  color_bg: "#ffffff"
+  color_text: "#1e293b"
+  spacing: 16
+  radius: 12
+  font_size_title: 20
+  font_size_body: 16
+layout:
+  header:
+    x: 24
+    y: 16
+    w: 512
+    h: 28
+    text: "詳細・設定"
+  back_btn:
+    x: 24
+    y: 56
+    w: 80
+    h: 32
+    text: "← 戻る"
+  event_detail:
+    x: 24
+    y: 104
+    w: 464
+    h: 150
+    title: "展覧会詳細"
+  reminder_settings:
+    x: 24
+    y: 272
+    w: 464
+    h: 100
+    title: "リマインド設定"
+  save_btn:
+    x: 24
+    y: 388
+    w: 120
+    h: 40
+    text: "保存"
+links_stories: [ST3]
+accessibility:
+  focus_order: [back_btn, event_detail, reminder_settings, save_btn]
+  aria:
+    - element: back_btn
+      role: button
+      aria-label: "前の画面に戻る"
+    - element: event_detail
+      role: region
+      aria-label: "展覧会詳細情報"
+    - element: reminder_settings
+      role: region
+      aria-label: "リマインド設定"
+    - element: save_btn
+      role: button
+      aria-label: "設定を保存"
+

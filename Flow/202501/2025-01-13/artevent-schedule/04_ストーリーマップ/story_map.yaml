@@ -1,0 +1,40 @@
+story_map:
+  persona_ref: P001
+  problem_refs: [PR1, PR2, PR3]
+  links:
+    - chain: [A101, PR1, SL1, ST1]
+    - chain: [A201, PR2, SL2, ST2]
+    - chain: [A301, PR3, SL3, ST3]
+  stories:
+    - id: ST1
+      summary: As a 忙しい社会人でアートが好きな人, I want AIが自動で展覧会情報を収集・一覧化してくれる, So that 手動で情報収集する手間を省き、見逃しを防げる
+      acceptance: 
+        - "複数のSNSやイベントサイトから自動で情報を収集できる"
+        - "収集した情報が一覧で表示される"
+        - "カレンダーに自動で反映される"
+      release: MVP
+      links: [PR1, SL1, A101]
+    - id: ST2
+      summary: As a 忙しい社会人でアートが好きな人, I want AIが最適なスケジュール案を作成・提案してくれる, So that 効率的に複数の展覧会を回れる
+      acceptance: 
+        - "空き時間に基づいてスケジュール案を自動生成できる"
+        - "会場間の移動時間を考慮したルート提案ができる"
+        - "複数の展覧会の最適な組み合わせを提案できる"
+      release: MVP
+      links: [PR2, SL2, A201]
+    - id: ST3
+      summary: As a 忙しい社会人でアートが好きな人, I want リマインド機能で見落としを防止したい, So that せっかくの展覧会を見逃さずに済む
+      acceptance: 
+        - "イベント当日のリマインド通知が届く"
+        - "開催期間終了前のアラートが表示される"
+        - "過去の参加記録を基にした次回イベント提案ができる"
+      release: Release1
+      links: [PR3, SL3, A301]
+  releases:
+    - name: MVP
+      includes: [ST1, ST2]
+    - name: Release1
+      includes: [ST3]
+  numbering_policy:
+    - prefix: ST=Story
+

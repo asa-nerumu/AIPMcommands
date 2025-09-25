@@ -1,0 +1,21 @@
+solution_map:
+  persona_ref: P001
+  problems: [PR1, PR2, PR3]
+  phases:
+    - id: PH1
+      name: 利用前
+      solutions:
+        - id: SL1
+          label: AIがユーザーの代わりに展覧会の情報を収集し一覧化してくれる
+          links: [PR1, A101, A102]
+        - id: SL2
+          label: AIがユーザーの代わりに展覧会を見に行くスケジュール案を作成・提案してくれる
+          links: [PR2, A201, A202]
+        - id: SL3
+          label: リマインド機能によって見落としを防止する
+          links: [PR3, A301, A302]
+  numbering_policy:
+    - prefix: SL=Solution, PH=Phase
+
+
+

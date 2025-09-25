@@ -1,0 +1,50 @@
+screen: SC1
+title: メイン画面
+tokens:
+  color_primary: "#3b82f6"
+  color_secondary: "#8b5cf6"
+  color_bg: "#f8fafc"
+  color_text: "#1e293b"
+  spacing: 16
+  radius: 12
+  font_size_title: 24
+  font_size_body: 16
+layout:
+  header: 
+    x: 24
+    y: 16
+    w: 512
+    h: 32
+    text: "Artevent Schedule"
+  event_list:
+    x: 24
+    y: 64
+    w: 464
+    h: 200
+    title: "今週の展覧会"
+  schedule_proposal:
+    x: 24
+    y: 280
+    w: 464
+    h: 120
+    title: "AI提案スケジュール"
+  settings_btn:
+    x: 24
+    y: 416
+    w: 120
+    h: 40
+    text: "設定"
+links_stories: [ST1, ST2]
+accessibility:
+  focus_order: [event_list, schedule_proposal, settings_btn]
+  aria:
+    - element: event_list
+      role: list
+      aria-label: "今週の展覧会一覧"
+    - element: schedule_proposal
+      role: region
+      aria-label: "AI提案スケジュール"
+    - element: settings_btn
+      role: button
+      aria-label: "設定画面を開く"
+

@@ -1,0 +1,112 @@
+# アートイベント管理アプリ MVP開発タスク（5-6個に集約）
+
+dev_tasks:
+  - id: T_COMMON_ENV
+    title: 環境準備・基盤構築
+    description: HTML/CSS/JSの基盤環境構築、localStorage設定、状態管理基盤
+    status: DONE
+    priority: 1
+    estimate_h: 1
+    depends: []
+    outputs:
+      - "src/index.html（メイン画面の基本構造）"
+      - "src/styles.css（デザインシステム・レスポンシブ対応）"
+      - "src/app.js（状態管理・イベントハンドリング基盤）"
+      - "src/data.js（サンプルデータ・APIモック）"
+    acceptance_criteria:
+      - "ブラウザでindex.htmlが正常に表示される"
+      - "レスポンシブデザインが動作する（モバイル・デスクトップ）"
+      - "コンソールエラーが発生しない"
+      - "localStorageの読み書きが正常に動作する"
+    test_points:
+      - "ブラウザでの表示確認"
+      - "開発者ツールでのエラー確認"
+      - "localStorage操作のテスト"
+
+  - id: T_ST1_EVENTS
+    title: イベント一覧表示機能（ST1）
+    description: 展覧会情報の一覧表示、カード形式UI、フィルタリング機能
+    status: DONE
+    priority: 2
+    estimate_h: 2
+    depends: [T_COMMON_ENV]
+    outputs:
+      - "src/events.js（イベントデータ管理・フィルタリング）"
+      - "src/ui/event-cards.js（イベントカード表示コンポーネント）"
+      - "src/ui/filters.js（フィルタリングUI）"
+    acceptance_criteria:
+      - "複数の展覧会情報が一覧で表示される"
+      - "各イベントカードにタイトル・期間・会場が表示される"
+      - "日付・会場・ジャンルでフィルタリングできる"
+      - "カードクリックで詳細表示に遷移する"
+    test_points:
+      - "イベント一覧の表示確認"
+      - "フィルタリング機能の動作確認"
+      - "カードクリック時の遷移確認"
+
+  - id: T_ST2_SCHEDULE
+    title: AIスケジュール提案機能（ST2）
+    description: 空き時間に基づくスケジュール自動生成、ルート提案、最適化アルゴリズム
+    status: DONE
+    priority: 3
+    estimate_h: 2
+    depends: [T_ST1_EVENTS]
+    outputs:
+      - "src/schedule.js（スケジュール生成ロジック）"
+      - "src/ui/schedule-proposal.js（スケジュール提案UI）"
+      - "src/utils/route-optimizer.js（ルート最適化）"
+    acceptance_criteria:
+      - "空き時間に基づいてスケジュール案を自動生成できる"
+      - "会場間の移動時間を考慮したルート提案ができる"
+      - "複数の展覧会の最適な組み合わせを提案できる"
+      - "スケジュール案を採用・カスタマイズできる"
+    test_points:
+      - "スケジュール生成ロジックの動作確認"
+      - "ルート最適化の計算確認"
+      - "UI操作でのスケジュール採用確認"
+
+  - id: T_ST3_REMINDER
+    title: リマインド機能（ST3）
+    description: イベント通知設定、カレンダー連携、アラート表示
+    status: TODO
+    priority: 4
+    estimate_h: 1
+    depends: [T_ST2_SCHEDULE]
+    outputs:
+      - "src/reminder.js（リマインド管理ロジック）"
+      - "src/ui/reminder-settings.js（設定UI）"
+      - "src/utils/calendar-integration.js（カレンダー連携）"
+    acceptance_criteria:
+      - "イベント当日のリマインド通知が届く"
+      - "開催期間終了前のアラートが表示される"
+      - "過去の参加記録を基にした次回イベント提案ができる"
+      - "カレンダーに自動で反映される"
+    test_points:
+      - "リマインド通知の動作確認"
+      - "アラート表示の確認"
+      - "カレンダー連携の動作確認"
+
+  - id: T_NFR_ACCESSIBILITY
+    title: アクセシビリティ・最終調整
+    description: VoiceOver対応、キーボードナビゲーション、パフォーマンス最適化
+    status: TODO
+    priority: 5
+    estimate_h: 1
+    depends: [T_ST3_REMINDER]
+    outputs:
+      - "src/accessibility.js（アクセシビリティ機能）"
+      - "src/performance.js（パフォーマンス最適化）"
+      - "src/utils/validation.js（入力検証）"
+    acceptance_criteria:
+      - "VoiceOverで全機能が操作できる"
+      - "キーボードのみで全操作が可能"
+      - "レスポンス時間が300ms以内"
+      - "エラーハンドリングが適切に動作する"
+    test_points:
+      - "アクセシビリティツールでの操作確認"
+      - "パフォーマンス測定"
+      - "エラーケースの動作確認"
+
+numbering_policy:
+  - prefix: T=Task
+  - status: TODO/IN_PROGRESS/DONE

@@ -1,0 +1,66 @@
+customer_problem_map:
+  persona_ref: P001
+  phases:
+    - id: PH1
+      actions:
+        - id: A101
+          thoughts: ["複数のSNSから情報を取得するのが大変", "情報が分散していて整理が困難"]
+          emotions: ["ストレス", "混乱", "焦り"]
+          issues: [PR1]
+        - id: A102
+          thoughts: ["メモやブックマークで管理しているが散らばる", "整理が困難"]
+          emotions: ["困った", "面倒"]
+          issues: [PR1]
+    - id: PH2
+      actions:
+        - id: A201
+          thoughts: ["複数のイベントを組み合わせてスケジュールを検討", "時間配分が難しい"]
+          emotions: ["悩む", "疲れる"]
+          issues: [PR2]
+        - id: A202
+          thoughts: ["空いている時間に合わせてイベントを選択", "最適な組み合わせを見つけるのが困難"]
+          emotions: ["困った", "迷う"]
+          issues: [PR2]
+    - id: PH3
+      actions:
+        - id: A301
+          thoughts: ["イベント当日のリマインド確認", "忘れやすい"]
+          emotions: ["不安", "焦り"]
+          issues: [PR3]
+        - id: A302
+          thoughts: ["実際に行ったイベントの記録・評価", "次回の参考にしたい"]
+          emotions: ["満足", "後悔"]
+          issues: [PR3]
+  problems:
+    - id: PR1
+      summary: 複数のSNSから情報を取得して整理するのが大変で、スケジューリングが難しく、見逃してしまう
+      causes: 
+        - "複数のSNSに分散されていて、カレンダーに反映が難しい"
+        - "複数の展示情報を１日の予定にまとめ上げるのが難しい"
+        - "情報が散らばって整理が困難"
+      impact: "見たかった展覧会を、開催期間が終わってから行けなかったことに気づいて、悲しくなる"
+      linked_actions: [A101, A102]
+      occurs_in_phases: [PH1]
+    - id: PR2
+      summary: 開催期間や会場がバラバラなので、同じ日に行ける展覧会のピックアップや、効率よく見て回れるルートの公安に時間と手間がかかる
+      causes:
+        - "開催期間や会場がバラバラ"
+        - "同じ日に行ける展覧会のピックアップが困難"
+        - "効率よく見て回れるルートの公安が困難"
+      impact: "ついでにあわせて行けたはずの展覧会を見逃していたことに後から気づいて、悔しくなる"
+      linked_actions: [A201, A202]
+      occurs_in_phases: [PH2]
+    - id: PR3
+      summary: 見に行く予定の展覧会の情報の一覧を作成していないため、単純に忘れている。また、記憶のみで考えていて、開催期間を勘違いしていることもある
+      causes:
+        - "見に行く予定の展覧会の情報の一覧を作成していない"
+        - "記憶のみで考えている"
+        - "開催期間を勘違いしている"
+      impact: "予定を決めきれなくて悩んで時間を多く費やしてしまい、疲れる"
+      linked_actions: [A301, A302]
+      occurs_in_phases: [PH3]
+  numbering_policy:
+    - prefix: PH=Phase, A=Action, PR=Problem
+
+
+

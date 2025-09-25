@@ -1,0 +1,40 @@
+<mxfile host="65bd71144e">
+    <diagram name="SC1_メイン画面" id="sc1-main-screen">
+        <mxGraphModel dx="538" dy="467" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1240" pageHeight="1754" background="#ffffff" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="screen" value="SC1 メイン画面" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#E2E8F0;strokeWidth=2;fontColor=#000000;" parent="1" vertex="1">
+                    <mxGeometry x="40" y="40" width="600" height="800" as="geometry"/>
+                </mxCell>
+                <mxCell id="header" value="Artevent Schedule" style="text;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;fontSize=24;fontStyle=1;fontColor=#1E293B;" parent="screen" vertex="1">
+                    <mxGeometry x="24" y="16" width="552" height="32" as="geometry"/>
+                </mxCell>
+                <mxCell id="eventListTitle" value="今週の展覧会" style="text;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;fontSize=18;fontColor=#374151;" parent="screen" vertex="1">
+                    <mxGeometry x="24" y="64" width="552" height="24" as="geometry"/>
+                </mxCell>
+                <mxCell id="eventCard1" value="🎨 ルーブル美術館展&#10;2025/1/15-1/20 東京都美術館&#10;[詳細を見る] [スケジュールに追加]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=1;align=left;verticalAlign=top;spacingLeft=12;spacingTop=8;fontColor=#000000;" parent="screen" vertex="1">
+                    <mxGeometry x="24" y="96" width="552" height="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="eventCard2" value="🖼️ 印象派の巨匠たち&#10;2025/1/18-1/25 国立西洋美術館&#10;[詳細を見る] [スケジュールに追加]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=1;align=left;verticalAlign=top;spacingLeft=12;spacingTop=8;fontColor=#000000;" parent="screen" vertex="1">
+                    <mxGeometry x="24" y="184" width="552" height="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="eventCard3" value="🎭 現代アート展&#10;2025/1/20-1/27 森美術館&#10;[詳細を見る] [スケジュールに追加]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=1;align=left;verticalAlign=top;spacingLeft=12;spacingTop=8;fontColor=#000000;" parent="screen" vertex="1">
+                    <mxGeometry x="24" y="272" width="552" height="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="scheduleTitle" value="AI提案スケジュール" style="text;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;fontSize=18;fontColor=#374151;" parent="screen" vertex="1">
+                    <mxGeometry x="24" y="368" width="552" height="24" as="geometry"/>
+                </mxCell>
+                <mxCell id="scheduleCard" value="📅 1/18(土) 14:00-16:00&#10;印象派の巨匠たち → ルーブル美術館展&#10;[このスケジュールを採用]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E0F2FE;strokeColor=#0EA5E9;strokeWidth=2;align=left;verticalAlign=top;spacingLeft=12;spacingTop=8;fontColor=#000000;" parent="screen" vertex="1">
+                    <mxGeometry x="24" y="400" width="552" height="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="settingsBtn" value="設定" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#3B82F6;fontColor=#FFFFFF;strokeColor=#3B82F6;fontSize=16;fontStyle=1;" parent="screen" vertex="1">
+                    <mxGeometry x="24" y="496" width="120" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="bottomSpace" value="" style="text;whiteSpace=wrap;html=1;" parent="screen" vertex="1">
+                    <mxGeometry x="24" y="560" width="552" height="40" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
